@@ -1,10 +1,6 @@
 "use client";
 import { useState } from "react";
-import {
-  createCategoryApi,
-  deleteCategoryApi,
-  updateCategoryApi,
-} from "../api/categories-api-repository";
+import { deleteCategoryApi } from "../api/categories-api-repository";
 
 export const useDeletedCategories = () => {
   const [loading, setLoading] = useState<boolean>(false);

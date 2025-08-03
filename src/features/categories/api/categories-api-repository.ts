@@ -43,6 +43,7 @@ export const createCategoryApi = async (
     }
   );
 };
+
 export const updateCategoryApi = async (
   id: string,
   body: ICreateCategory

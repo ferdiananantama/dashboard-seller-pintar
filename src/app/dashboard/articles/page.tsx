@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import ArticleView from "@/features/articles";
 
 export default function index() {
@@ -6,7 +7,9 @@ export default function index() {
       <div className="layout-container flex h-full grow flex-col">
         <main className="px-4 sm:px-36 flex flex-1 justify-center py-5">
           <div className="layout-content-container flex flex-col w-full max-w-[960px] flex-1 gap-4">
-            <ArticleView />
+            <Suspense fallback={<div>Loading categories...</div>}>
+              <ArticleView />
+            </Suspense>
           </div>
         </main>
       </div>

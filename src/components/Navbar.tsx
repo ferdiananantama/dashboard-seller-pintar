@@ -5,7 +5,6 @@ import { Menu, X, LogOut } from "lucide-react";
 import { Button } from "@/components/ui/button"; // gunakan komponen Button shadcn/ui jika ada
 import { useProfile } from "@/features/auth/hooks/useProfile";
 import { useRouter } from "next/navigation";
-import { useModal } from "@/hooks/use-modal";
 
 export default function Navbar() {
   const router = useRouter();

@@ -76,6 +76,7 @@ export default function useModalAddArticle() {
     handleSubmit,
     watch,
     setValue,
+    errors,
     control,
 
     isOpenConfirm,

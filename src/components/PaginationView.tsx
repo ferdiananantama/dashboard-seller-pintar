@@ -1,4 +1,3 @@
-// PaginationView.tsx
 "use client";
 
 import {

@@ -1,4 +1,5 @@
 import CategoryDataView from "@/features/categories";
+import { Suspense } from "react";
 
 export default function CategoriesView() {
   return (
@@ -10,7 +11,10 @@ export default function CategoriesView() {
               <h2 className="text-[#0c151d] text-xl font-semibold leading-tight tracking-[-0.015em] mb-4">
                 Categories
               </h2>
-              <CategoryDataView />
+
+              <Suspense fallback={<div>Loading categories...</div>}>
+                <CategoryDataView />
+              </Suspense>
             </div>
           </div>
         </main>

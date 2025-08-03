@@ -41,8 +41,19 @@ export default function ModalAddArticle(props: TOpenModalAdd) {
                     type="text"
                     placeholder="Input category"
                     className="h-12"
-                    {...model.register("title")}
+                    {...model.register("title", {
+                      required: "Title is required",
+                      minLength: {
+                        value: 3,
+                        message: "Title must be at least 3 characters",
+                      },
+                    })}
                   />
+                  {model.errors.title && (
+                    <p className="text-red-500 text-xs">
+                      {model.errors.title.message}
+                    </p>
+                  )}
                 </div>
                 <div className="flex flex-col gap-2">
                   <label>Category</label>
@@ -54,8 +65,19 @@ export default function ModalAddArticle(props: TOpenModalAdd) {
                     type="text"
                     placeholder="Input category"
                     className="h-12"
-                    {...model.register("content")}
+                    {...model.register("content", {
+                      required: "Content is required",
+                      minLength: {
+                        value: 3,
+                        message: "Content must be at least 3 characters",
+                      },
+                    })}
                   />
+                  {model.errors.content && (
+                    <p className="text-red-500 text-xs">
+                      {model.errors.content.message}
+                    </p>
+                  )}
                 </div>
               </div>
             </div>

@@ -1,3 +1,4 @@
+"use client";
 import { useModal } from "@/hooks/use-modal";
 import { useState } from "react";
 import { useForm } from "react-hook-form";

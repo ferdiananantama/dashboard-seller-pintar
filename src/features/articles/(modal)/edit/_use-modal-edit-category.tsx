@@ -1,8 +1,8 @@
+"use client";
 import { useModal } from "@/hooks/use-modal";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import toast from "react-hot-toast";
-
 import { useSearchParams } from "next/navigation";
 import { useUpdateArticle } from "../../hook/useUpdateArticle";
 import { useArticleDetail } from "../../hook/useArticleDetail";
